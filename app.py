@@ -6,11 +6,7 @@ import numpy as np
 from soiling import simulate_soiling
 from pv_model import estimate_clean_energy
 from economics import cleaning_decision
-from weather import (
-    search_uzbekistan_postcode,
-    search_uzbekistan_place,
-    get_weather
-)
+from weather import get_forecast
 st.set_page_config(page_title="SolarClean Uzbekistan", page_icon="☀️", layout="wide")
 st.title("☀️ SolarClean Uzbekistan")
 st.caption("Quyosh panellarining changlanishini baholash va tozalash vaqtini iqtisodiy optimallashtirish")
