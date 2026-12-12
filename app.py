@@ -7,7 +7,11 @@ from soiling import simulate_soiling
 from pv_model import estimate_clean_energy
 from economics import cleaning_decision
 from weather import get_weather
-
+from weather import (
+    search_uzbekistan_postcode,
+    search_uzbekistan_place,
+    get_weather
+)
 
 st.set_page_config(page_title="SolarClean Uzbekistan", page_icon="☀️", layout="wide")
 st.title("☀️ SolarClean Uzbekistan")
