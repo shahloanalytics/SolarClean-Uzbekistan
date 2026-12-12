@@ -1,10 +1,10 @@
 import streamlit as st
 import pandas as pd
 import numpy as np
-from soiling import simulate_soiling
-from pv_model import estimate_clean_energy
-from economics import cleaning_decision
-from weather import get_forecast
+from solarclean.soiling import simulate_soiling
+from solarclean.pv_model import estimate_clean_energy
+from solarclean.economics import cleaning_decision
+from solarclean.weather import get_forecast
 
 st.set_page_config(page_title="SolarClean Uzbekistan", page_icon="☀️", layout="wide")
 st.title("☀️ SolarClean Uzbekistan")
